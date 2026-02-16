@@ -13,7 +13,6 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Card
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -97,7 +96,7 @@ fun DetailCocktailScreen(modifier: Modifier){
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
                 Image(
-                    painterResource(R.drawable.fmc2c),
+                    painterResource(R.drawable.fcm2c),
                     contentDescription = "Un cocktail français de poudre, plombs, explosifs et une consommation sans compter pour un résultat en longueur...",
                     contentScale = ContentScale.Crop,
                     modifier = Modifier
@@ -123,24 +122,24 @@ fun DetailCocktailScreen(modifier: Modifier){
                     CategoryView(Category.HEAVY)
                 }
                 Text(
-                    text = "Char superlourd",
+                    text = "Char lourd",
                     color = colorResource(R.color.light_grey)
                 )
-                Card() {
+                Card(modifier = Modifier.padding(16.dp, 8.dp)) {
                     Column(
                         Modifier.padding(16.dp)
                             .fillMaxWidth()) {
                         Text(stringResource(R.string.igrendient))
-                        Text("Coca-cola")
-                        Text("Lemon juice")
+                        Text("Pétrol")
+                        Text("Tôles d'acier boulonnées")
                     }
                 }
-                Card() {
+                Card(modifier = Modifier.padding(16.dp, 8.dp)) {
                     Column(
                         Modifier.padding(16.dp)
                             .fillMaxWidth()) {
                         Text(stringResource(R.string.preparation))
-                        Text("Take a glass, pourthe coke in the glass, then you take 7 drops of lemon juice")
+                        Text("Prenez un équipage de 12 personnes ainsi qu'environ 70 munitions antichar de 75mm.")
                     }
                 }
             }
